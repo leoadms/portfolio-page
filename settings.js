@@ -37,7 +37,7 @@ window.MESH_SETTINGS = {
   page2: [
     {"text":"leo adams","font":"IBM Plex Mono","weight":700,"size":12,"gap":17},
     {"text":"","font":"IBM Plex Mono","weight":700,"size":12,"gap":22},
-    {"text":"designer, architect, teacher","font":"IBM Plex Mono","weight":400,"size":12,"gap":12},
+    {"text":"computational designer, architect, teacher","font":"IBM Plex Mono","weight":400,"size":12,"gap":12},
     {"text":"based in stuttgart, germany","font":"IBM Plex Mono","weight":400,"size":12,"gap":12},
     {"text":"","font":"IBM Plex Mono","weight":400,"size":12,"gap":12},
     {"text":">education","font":"IBM Plex Mono","weight":500,"size":12,"gap":12},
